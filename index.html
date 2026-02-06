@@ -1,0 +1,90 @@
+<!--<style>
+.overlay{
+
+    background-color: black;
+    width: 100%;
+    height:100%;
+    position:absolute;
+    top:0px;
+    left:0px;
+    opacity: 0.8;
+    display:none;
+    z-index: 1;
+
+}
+
+.popup
+{
+    z-index: 2;
+    width: 30%;
+    height: 10%;
+    position: absolute;
+    display: none;
+    left: 30%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+</style>
+
+<button onclick="show()">show</button>
+<div class ="overlay">
+
+
+</div>
+<div class="popup">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem unde molestiae est ad quis culpa quia neque quasi mollitia, consequuntur natus aspernatur eius possimus hic soluta, nisi rerum in suscipit.</p>
+    <button onclick="closepopup()">close</button>
+</div>
+
+<script>
+    //select popupoverlay 
+    //select popupbox
+    var popupoverlay=document.querySelector(".overlay")
+    var popupbox=document.querySelector(".popup")
+    
+
+    function show()
+    {
+      
+        popupbox.style.display="block";
+        popupoverlay.style.display="block";
+
+    }
+    
+
+    function closepopup()
+
+    {
+        
+       popupbox.style.display="none";
+        popupoverlay.style.display="none";
+    }
+    
+    </script>-->
+    <!--Event handler(using)
+    <button onclick="alret()">show</button>
+    <script>
+        function alret()
+        {
+            alert("hello")
+        }
+        
+        </script>-->
+
+        <!--Event listener(using)-->
+
+        <button id="btn">show</button>
+
+        <script>
+        var button = document.getElementById("btn");
+
+       button.addEventListener("click", function (){
+            alert("hello")
+        })
+
+        button.addEventListener("mouseover", function (){
+            alert("mouse over event")
+        })
+        
